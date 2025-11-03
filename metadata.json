@@ -1,0 +1,5 @@
+{
+  "name": "Copy of RHL Visual Workbench - VibeCoding",
+  "description": "An interactive AI workbench to train and visualize a Rapid Heuristic Learner. Define datasets as input/output pairs, train the model with visual feedback, and inspect its internal prototypes to understand how it learns.",
+  "requestFramePermissions": []
+}
